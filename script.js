@@ -37,5 +37,4 @@ function createBox(rank, name, logo, link) {
 
     const container = document.getElementById("list-container");
     container.appendChild(divBox);
-    console.log("added: " + name);
 }
